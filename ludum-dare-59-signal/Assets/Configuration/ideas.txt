@@ -1,0 +1,24 @@
+-SIGNAL
+-player carries a beacon of some kind.
+-have to collect batteries to maintain its signal.
+-if the signal reaches 0, the game ends and the player is lost.
+-player is actually controlling the character through a screen outside the dungeon.
+-have a tv screen effect.
+
+-merge health and signal together.
+-signal reduces over time due to battery loss. getting hit by an enemy also reduces signal.
+-player has to make it back to base before signal runs out.
+-if signal reaches 0, game over.
+-some biome types have greater signal loss than others.
+-starting level has 0 signal decay.
+-points can be used for upgrades at the main menu.
+-player does not have to return.
+-once the player runs out of signal, they keep the resources and can start again.
+
+-no longer going to upgrades.
+-high score based game.
+-first 4 floors are in the first biome.
+-second 4 floors are in the second biome.
+-each biome has 8 levels to choose from. each is picked randomly.
+
+-add effects as signal decreases. maybe a static effect that gets worse as signal gets lower.

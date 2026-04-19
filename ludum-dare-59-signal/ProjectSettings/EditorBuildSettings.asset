@@ -6,7 +6,37 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
+    path: Assets/Scenes/scn-menu.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/scn-additive-scene-transitions.unity
+    guid: 051043bbdbebf52419d69356c7711f9a
+  - enabled: 1
+    path: Assets/Scenes/scn-game.unity
+    guid: f5bb10f616d57904cba4069d74b55718
+  - enabled: 1
+    path: Assets/Scenes/scn-game-over.unity
+    guid: ec5965b505f847d4b80e551c95e7eb93
+  - enabled: 1
+    path: Assets/Scenes/Levels/scn-level-0.unity
+    guid: 86e3130e1227a294ea81be95b168476a
+  - enabled: 1
+    path: Assets/Scenes/Levels/scn-level-1.unity
+    guid: 2e88ba26f85f61240b0e6f4055e55f03
+  - enabled: 1
+    path: Assets/Scenes/Levels/scn-level-2.unity
+    guid: 6aa7fd3d346f8fc4693d0d23c9866511
+  - enabled: 1
+    path: Assets/Scenes/Levels/scn-level-3.unity
+    guid: 73e0d5e5087480f4f8ffe320d92eadf3
+  - enabled: 1
+    path: Assets/Scenes/Levels/scn-level-4.unity
+    guid: f415a6806d1e08f46be3b33bdc491788
+  - enabled: 1
+    path: Assets/Scenes/Levels/scn-level-5.unity
+    guid: 8b02275c891cd8344b6fc2073763eb8e
+  - enabled: 1
+    path: Assets/Scenes/Levels/scn-level-6.unity
+    guid: dcfbb8c7f99174945a28415e141abeaf
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
